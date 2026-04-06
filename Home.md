@@ -13,7 +13,7 @@ Documentação sobre o que estamos construindo e para quem.
 | Página | Descrição |
 |--------|-----------|
 | [Visão do Produto](Produto-Visao) | Problema, personas, pilares e métricas de sucesso |
-| [Personas](Produto-Personas) | Perfis detalhados dos usuários da plataforma |
+| [Personas](https://github.com/AndreVinnis/RentHub/wiki/Produto%E2%80%90Personas) | Perfis detalhados dos usuários da plataforma |
 | [User Stories](Produto-User-Stories) | Backlog de histórias de usuário por épico |
 | [Definition of Done](Produto-Definition-of-Done) | Critérios para considerar uma história concluída |
 
