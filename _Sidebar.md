@@ -1,6 +1,6 @@
 ### Navegação
 * [Home](Home)
-* [Produto](https://github.com/AndreVinnis/TestandoUmasParadas/wiki/Produto)
+* [Produto](https://github.com/AndreVinnis/RentHub/wiki/Produto)
 * [[Requisitos]]
 * [[Arquitetura]]
 * [[Modelo de Dados]]
