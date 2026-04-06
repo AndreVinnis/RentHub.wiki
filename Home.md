@@ -1,0 +1,54 @@
+# RentHub — Wiki do projeto
+
+Bem-vindo à documentação oficial do RentHub. Esta wiki centraliza todo o conhecimento do projeto: visão de produto, processos do time e decisões técnicas.
+
+> **Dica:** se é sua primeira vez aqui, comece pela [Visão do Produto](Produto-Visao).
+
+---
+
+## Produto
+
+Documentação sobre o que estamos construindo e para quem.
+
+| Página | Descrição |
+|--------|-----------|
+| [Visão do Produto](Produto-Visao) | Problema, personas, pilares e métricas de sucesso |
+| [Personas](Produto-Personas) | Perfis detalhados dos usuários da plataforma |
+| [User Stories](Produto-User-Stories) | Backlog de histórias de usuário por épico |
+| [Definition of Done](Produto-Definition-of-Done) | Critérios para considerar uma história concluída |
+
+---
+
+## Processos
+
+Como o time trabalha e organiza o desenvolvimento.
+
+| Página | Descrição |
+|--------|-----------|
+| [Cerimônias Scrum](Processo-Cerimonias) | Rituais, cadência e responsabilidades |
+| [Gestão do Backlog](Processo-Backlog) | Como priorizamos e refinamos itens |
+| [Acordos do Time](Processo-Acordos) | Convenções de código, git, comunicação e horários |
+| [Histórico de Sprints](Processo-Sprints) | Resumo de cada sprint concluído |
+
+---
+
+## Técnico
+
+Arquitetura, setup e decisões de engenharia.
+
+| Página | Descrição |
+|--------|-----------|
+| [Arquitetura do Sistema](Tecnico-Arquitetura) | Visão geral dos componentes e integrações |
+| [Setup do Ambiente Local](Tecnico-Setup) | Como rodar o projeto na sua máquina |
+| [Decisões de Design (ADR)](Tecnico-ADR) | Registro de decisões arquiteturais importantes |
+| [Documentação da API](Tecnico-API) | Endpoints, contratos e exemplos |
+
+---
+
+## Sobre este projeto
+
+- **Time:** André Luan Bernado Queiroga, André Vinícius Barros Macambira.
+- **Metodologia:** Scrum
+- **Repositório:** [Link do repositório](https://github.com/AndreVinnis/RentHub)
+- **Board de tarefas:** _[link do GitHub Projects ou Trello]_
+- **Início do projeto:** _[data]_
