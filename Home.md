@@ -2,7 +2,7 @@
 
 Bem-vindo à documentação oficial do RentHub. Esta wiki centraliza todo o conhecimento do projeto: visão de produto, processos do time e decisões técnicas.
 
-> **Dica:** se é sua primeira vez aqui, comece pela [Visão do Produto](Produto-Visao).
+> **Dica:** se é sua primeira vez aqui, comece pela [Visão de Produto](https://github.com/AndreVinnis/RentHub/wiki/Produto%E2%80%90Visao).
 
 ---
 
