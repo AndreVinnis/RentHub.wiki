@@ -45,7 +45,7 @@
 | Locatário | Busca e reserva itens | Confiança no anúncio e clareza contratual |
 | Administrador | Modera a plataforma | Ferramentas de supervisão e resolução de disputas |
 
-> Veja os perfis detalhados em [Personas](Produto-Personas).
+> Veja os perfis detalhados em [Personas](https://github.com/AndreVinnis/RentHub/wiki/Produto%E2%80%90Personas).
 
 ---
 
