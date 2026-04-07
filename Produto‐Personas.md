@@ -103,4 +103,4 @@ Persona é a representação do perfil de um usuário real da plataforma. Ela gu
 
 | Data | Alteração | Autor |
 |------|-----------|-------|
-| 06/04/2026 | Versão inicial criada | André Vinícius Barros Macambira |
+| 06/04/2026 | Versão inicial criada | André Vinícius |
