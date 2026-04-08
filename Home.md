@@ -25,7 +25,7 @@ Como o time trabalha e organiza o desenvolvimento.
 
 | Página | Descrição |
 |--------|-----------|
-| [Cerimônias Scrum](Processo-Cerimonias) | Rituais, cadência e responsabilidades |
+| [Cerimônias Scrum](https://github.com/AndreVinnis/RentHub/wiki/Processo%E2%80%90Cerimonias)| Rituais, cadência e responsabilidades |
 | [Gestão do Backlog](Processo-Backlog) | Como priorizamos e refinamos itens |
 | [Acordos do Time](Processo-Acordos) | Convenções de código, git, comunicação e horários |
 | [Histórico de Sprints](Processo-Sprints) | Resumo de cada sprint concluído |
