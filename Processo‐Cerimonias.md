@@ -21,7 +21,7 @@ Semana 1
   Ter–Sex   — Daily assíncrona
 
 Semana 2
-  Ter–Qui   — Daily assíncrona
+  Seg–Qui   — Daily assíncrona
   Sexta     — Sprint Review + Retrospectiva (síncrona)
   Sexta     — Backlog Refinement (logo após a retro, mesmo dia)
 ```
