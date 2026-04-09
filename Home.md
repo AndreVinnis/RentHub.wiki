@@ -47,8 +47,8 @@ Arquitetura, setup e decisões de engenharia.
 
 ## Sobre este projeto
 
-- **Time:** André Luan Bernado Queiroga, André Vinícius Barros Macambira.
+- **Time:** André Luan Bernardo Queiroga, André Vinícius Barros Macambira.
 - **Metodologia:** Scrum
 - **Repositório:** [Link do repositório](https://github.com/AndreVinnis/RentHub)
-- **Board de tarefas:** _[link do GitHub Projects ou Trello]_
-- **Início do projeto:** _[data]_
+- **Board de tarefas:** [Link do Jira](https://andrevmacambira.atlassian.net/jira/software/projects/SCRUM/summary)
+- **Início do projeto:** 06/04/2026
