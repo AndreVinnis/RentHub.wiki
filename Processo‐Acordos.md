@@ -1,7 +1,7 @@
 # Acordos do time
 
-**Última atualização:** 06/04/2026  
-**Responsável:** Scrum Master — _[nome]_
+**Última atualização:** 09/04/2026  
+**Responsável:** Scrum Master — André Vinícius
 
 ---
 
@@ -138,4 +138,4 @@ docs(wiki): atualiza página de acordos do time
 
 | Data | Alteração | Autor |
 |------|-----------|-------|
-| 06/04/2026 | Versão inicial criada | _[nome]_ |
+| 09/04/2026 | Versão inicial criada | André Vinícius |
