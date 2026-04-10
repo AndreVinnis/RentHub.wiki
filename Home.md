@@ -38,7 +38,7 @@ Arquitetura, setup e decisões de engenharia.
 
 | Página | Descrição |
 |--------|-----------|
-| [Arquitetura do Sistema](Tecnico-Arquitetura) | Visão geral dos componentes e integrações |
+| [Arquitetura do Sistema](https://github.com/AndreVinnis/RentHub/wiki/Tecnico%E2%80%90Arquitetura) | Visão geral dos componentes e integrações |
 | [Setup do Ambiente Local](Tecnico-Setup) | Como rodar o projeto na sua máquina |
 | [Decisões de Design (ADR)](https://github.com/AndreVinnis/RentHub/wiki/Tecnico%E2%80%90ADR) | Registro de decisões arquiteturais importantes |
 | [Documentação da API](Tecnico-API) | Endpoints, contratos e exemplos |
