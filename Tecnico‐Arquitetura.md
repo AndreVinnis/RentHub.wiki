@@ -28,11 +28,10 @@ PostgreSQL PostgreSQL PostgreSQL PostgreSQL PostgreSQL PostgreSQL
            + Redis               + S3
                         |                   |                   |
                         └───────────────────┘───────────────────┘
-                                      |
-                                 RabbitMQ
-                            (mensageria assíncrona)
+                                            |
+                                        RabbitMQ
+                                 (mensageria assíncrona)
 ```
-
 ---
 
 ## Serviços
