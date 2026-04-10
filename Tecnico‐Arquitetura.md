@@ -19,15 +19,15 @@ Frontend (React / Next.js)
         ▼
    API Gateway          ← ponto único de entrada, valida JWT
         |
-   ┌────┴──────────────────────────────────┐
+   ┌────┴──────────────────────────────────────────────────────┐
    ▼         ▼          ▼          ▼        ▼         ▼        ▼
 User      Item       Rental    Contract  Payment   Review  Notification
 Service   Service    Service   Service   Service   Service  Service
   |          |          |          |        |
 PostgreSQL PostgreSQL PostgreSQL PostgreSQL PostgreSQL PostgreSQL
            + Redis               + S3
-                       |                    |                    |
-                       └────────────────────┘────────────────────┘
+                        |                   |                   |
+                        └───────────────────┘───────────────────┘
                                       |
                                  RabbitMQ
                             (mensageria assíncrona)
