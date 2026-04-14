@@ -243,4 +243,4 @@ classDiagram
 
 | Data | Alteração | Autor |
 |------|-----------|-------|
-| 06/04/2026 | Versão inicial com todos os serviços | André Vinícius |
+| 14/04/2026 | Versão inicial com todos os serviços | André Vinícius |
