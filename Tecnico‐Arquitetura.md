@@ -173,6 +173,11 @@ Todos os serviços sobem localmente com um único `docker-compose up`. Cada serv
 
 ---
 
+## Diagrama de classes
+[Diagramas de Classes](https://github.com/AndreVinnis/RentHub/wiki/Tecnico%E2%80%90Diagramas%E2%80%90Classes)
+
+---
+
 ## Resumo tecnológico
 
 | Serviço | Linguagem | Framework | Banco |
